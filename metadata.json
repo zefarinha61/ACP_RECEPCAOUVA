@@ -1,0 +1,9 @@
+
+{
+  "name": "Adega Palmela - Receção de Uva",
+  "description": "Uma aplicação profissional para a gestão e registo da entrada de uva na Adega Cooperativa de Palmela, com análise de qualidade assistida por IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
